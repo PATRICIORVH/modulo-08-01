@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="contenedor">
+    <section class="vista">
+      <h1>Lista de productos</h1>
+      <p>Consumo del endpoint <code>/api/v1/productos</code> y detalle por ID.</p>
+
+      <div class="acciones">
+        <button id="btnCargarProductos">Ver lista</button>
+        <input type="number" id="productoId" placeholder="ID de producto" min="1" />
+        <button id="btnDetalleProducto">Ver detalle</button>
+        <a class="volver" href="/">Volver al inicio</a>
+      </div>
+
+      <table class="tabla">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody id="tablaProductos"></tbody>
+      </table>
+
+      <div id="resultadoProducto" class="resultado"></div>
+    </section>
+  </div>
+
+  <script src="productos.js"></script>
+</body>
+</html>
